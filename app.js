@@ -10,10 +10,14 @@ const app = express();
 
 // Database connection
 const db = mysql.createConnection({
-    host: 'localhost',
-    user: 'root',
-    password: '',
-    database: 'C237_regapp'
+    host: 'c237-meilan-mysql.mysql.database.azure.com',
+    user: 'c237_012',
+    password: 'c237012@2026!',
+    database: 'C237_012_team2_registrationapp', 
+    ssl: {
+         rejectUnauthorized: false
+    }   
+
 });
 
 db.connect((err) => {
